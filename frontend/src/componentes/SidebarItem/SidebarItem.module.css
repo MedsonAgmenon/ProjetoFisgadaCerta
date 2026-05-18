@@ -1,0 +1,38 @@
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: background 0.18s, color 0.18s;
+}
+
+.item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.active {
+  background: linear-gradient(90deg, rgba(0,180,166,0.25), rgba(0,180,166,0.1));
+  color: #fff;
+  border-left: 3px solid #00B4A6;
+}
+
+.active .icon {
+  color: #00B4A6;
+}
+
+.icon {
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.label {
+  font-weight: 500;
+}

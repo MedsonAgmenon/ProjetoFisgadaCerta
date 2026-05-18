@@ -1,0 +1,50 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider (JetBrains)
+.idea/
+
+# Publicação
+publish/
+out/
+
+# Configurações locais sensíveis
+appsettings.Development.json
+appsettings.Local.json
+
+# Certificados e chaves
+*.pfx
+*.key
+*.pem
+
+# Banco de dados local
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# NuGet
+*.nupkg
+.nuget/
+packages/
+
+# Cobertura de testes
+TestResults/
+coverage/
+*.coverage
+*.coveragexml

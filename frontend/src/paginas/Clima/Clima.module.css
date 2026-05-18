@@ -1,0 +1,113 @@
+.container { display: flex; flex-direction: column; min-height: 100vh; background: var(--bg); }
+.conteudo { padding: 28px 32px; flex: 1; max-width: 1100px; width: 100%; }
+
+.pageHeader { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+.titulo { font-size: 1.5rem; font-weight: 800; color: var(--navy); letter-spacing: -0.3px; margin: 0; }
+.sub { color: var(--text-muted); font-size: 0.9rem; margin: 0; }
+.badgeFonte { background: #e0f2fe; color: #0369a1; font-size: 0.78rem; font-weight: 600; padding: 6px 14px; border-radius: 50px; white-space: nowrap; }
+
+.vazio { color: var(--text-muted); font-style: italic; text-align: center; padding: 48px; }
+.erro { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; border-radius: var(--radius-sm); padding: 14px 18px; font-size: 0.9rem; }
+
+.cardHoje {
+  display: flex;
+  gap: 0;
+  background: linear-gradient(135deg, var(--navy) 0%, #00617a 100%);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(27,61,92,0.2);
+  margin-bottom: 32px;
+  color: #fff;
+}
+
+.hojeEsquerda {
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 220px;
+  background: rgba(0,0,0,0.15);
+}
+
+.hojeData { font-size: 0.85rem; color: rgba(255,255,255,0.75); margin: 0; text-transform: capitalize; }
+.hojeEmoji { font-size: 3.5rem; line-height: 1; margin: 8px 0 4px; }
+.hojeClima { font-size: 1rem; font-weight: 600; margin: 0; color: rgba(255,255,255,0.9); }
+
+.hojeTemp { display: flex; align-items: baseline; gap: 10px; margin-top: 4px; }
+.tempMax { font-size: 2.4rem; font-weight: 800; }
+.tempMin { font-size: 1.3rem; font-weight: 600; color: rgba(255,255,255,0.6); }
+
+.hojeDireita { flex: 1; padding: 28px; display: flex; flex-direction: column; gap: 20px; }
+
+.hojeStats { display: flex; gap: 24px; flex-wrap: wrap; }
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  min-width: 70px;
+}
+.stat svg { font-size: 1.3rem; color: rgba(255,255,255,0.8); }
+.stat span { font-size: 0.95rem; font-weight: 700; }
+.stat small { font-size: 0.72rem; color: rgba(255,255,255,0.65); text-transform: uppercase; letter-spacing: 0.4px; }
+
+.pescaBox {
+  background: rgba(255,255,255,0.1);
+  border: 1.5px solid;
+  border-radius: var(--radius-sm);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.pescaHeader { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pescaLabel { font-size: 0.88rem; font-weight: 700; flex: 1; }
+.pescaScore { font-size: 0.75rem; font-weight: 700; padding: 3px 10px; border-radius: 50px; color: #fff; }
+.pescaHorario { font-size: 0.88rem; color: rgba(255,255,255,0.85); margin: 0; font-weight: 600; }
+.pescaOrientacao { font-size: 0.83rem; color: rgba(255,255,255,0.75); margin: 0; line-height: 1.5; }
+
+.secaoTitulo { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 14px; }
+
+.semana {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cardDia {
+  background: var(--white);
+  border-radius: var(--radius);
+  border: 2px solid var(--border);
+  padding: 14px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-shadow: var(--shadow);
+  transition: transform 0.18s, border-color 0.18s, box-shadow 0.18s;
+  cursor: pointer;
+}
+.cardDia:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.12); border-color: var(--teal); }
+.cardDiaAtivo { border-color: var(--teal); background: linear-gradient(135deg, #f0fdf9, #eff6ff); box-shadow: 0 4px 16px rgba(0,153,204,0.18); }
+
+.diaNome { font-size: 0.8rem; font-weight: 800; color: var(--navy); margin: 0; text-transform: capitalize; }
+.diaData { font-size: 0.72rem; color: var(--text-muted); margin: 0; }
+.diaEmoji { font-size: 1.6rem; }
+.diaTemps { display: flex; gap: 6px; align-items: baseline; }
+.diaTemps .tempMax { font-size: 1rem; }
+.diaTemps .tempMin { font-size: 0.82rem; }
+.diaLua { font-size: 1rem; }
+.diaScore { font-size: 0.65rem; font-weight: 700; color: #fff; padding: 2px 8px; border-radius: 50px; text-align: center; }
+
+.fonte { font-size: 0.78rem; color: var(--text-muted); text-align: center; margin-top: 8px; }
+
+@media (max-width: 900px) {
+  .cardHoje { flex-direction: column; }
+  .semana { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 480px) {
+  .semana { grid-template-columns: repeat(2, 1fr); }
+  .conteudo { padding: 20px 16px; }
+}

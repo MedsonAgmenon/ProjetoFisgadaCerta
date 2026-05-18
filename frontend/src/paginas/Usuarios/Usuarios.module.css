@@ -1,0 +1,115 @@
+.container { display: flex; flex-direction: column; min-height: 100vh; }
+
+.conteudo { padding: 28px 32px; flex: 1; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.3px;
+}
+
+.btnNovo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 22px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 3px 10px rgba(240,90,40,0.3);
+}
+
+.btnNovo:hover {
+  background-color: color-mix(in srgb, var(--orange) 85%, black);
+  transform: translateY(-1px);
+}
+
+.tableWrapper {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.table { width: 100%; border-collapse: collapse; }
+
+.table thead tr {
+  background: linear-gradient(90deg, #f8fafc, #f1f5f9);
+}
+
+.table th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.table td {
+  padding: 14px 20px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.table tr:last-child td { border-bottom: none; }
+
+.table tbody tr:hover td { background-color: #fafbfc; }
+
+.badgeSim {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badgeNao {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.btnEdit, .btnDelete {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1.05rem;
+  padding: 6px 10px;
+  border-radius: 8px;
+  transition: background 0.18s;
+}
+
+.btnEdit { color: var(--navy); }
+.btnEdit:hover { background-color: #e8f0fe; }
+
+.btnDelete { color: var(--orange); }
+.btnDelete:hover { background-color: #fff1ec; }
+
+.vazio {
+  text-align: center;
+  color: var(--text-muted);
+  font-style: italic;
+  padding: 48px !important;
+}
